@@ -1,4 +1,5 @@
-Intro-to-Quant-Assignment_2
+# Intro-to-Quantitative-Trading
+assignment 2
 
 
 
