@@ -1,4 +1,5 @@
 # Intro-to-Quantitative-Trading
+assignment 1
 
 
 So your first task would be to choose 5 stocks of your choice,download their data as a data frame and calculate the following ratios: i) Open/Close ii)Open/Low iii)High/Low iv)High/Close And find no. time these ratios become equal to 0.35, 0.5, 1, 3.5. The time period for the same would be Jan 2022 to Jan 2023.
